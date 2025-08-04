@@ -27,7 +27,7 @@ SECRET_KEY = 'django-insecure-%ob4)m6yl5#ko22sb19=2mvui46c$m1drwm8s78ziah^2!u0jb
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ["https://poll-django-3.onrender.com"]
+ALLOWED_HOSTS = ["*"]
 
 
 # Application definition
@@ -77,19 +77,19 @@ WSGI_APPLICATION = 'best_player.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/5.1/ref/settings/#databases
 
-# DATABASES = {
-#     'default': {
-#         'ENGINE': 'django.db.backends.sqlite3',
-#         'NAME': BASE_DIR / 'db.sqlite3',
-#     }
-# }
-
 DATABASES = {
-    'default': dj_database_url.config(
-     default='postgresql://postgres:postgres@localhost:5432/mysite',        
-     conn_max_age=600    
-     )
+    'default': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': BASE_DIR / 'db.sqlite3',
+    }
 }
+
+# DATABASES = {
+#     'default': dj_database_url.config(
+#      default='postgresql://postgres:postgres@localhost:5432/mysite',        
+#      conn_max_age=600    
+#      )
+# }
 
 # Password validation
 # https://docs.djangoproject.com/en/5.1/ref/settings/#auth-password-validators

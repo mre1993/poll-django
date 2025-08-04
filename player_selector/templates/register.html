@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ثبت نام</title>
+    <title>Sign up</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -61,7 +61,7 @@
 </head>
 <body>
     <div class="container">
-        <h2>ثبت نام</h2>
+        <h2>Sign up</h2>
         <form method="post">
             {% csrf_token %}
             {% for field in form %}
@@ -71,7 +71,7 @@
                     {{ field.errors }}
                 </div>
             {% endfor %}
-            <input type="submit" value="ثبت نام">
+            <input type="submit" value="Sign up">
         </form>
     </div>
 </body>

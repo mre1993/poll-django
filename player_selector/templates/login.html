@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ورود به حساب کاربری</title>
+    <title>Login</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -55,14 +55,14 @@
 </head>
 <body>
     <div class="login-container">
-        <h2>ورود به حساب کاربری</h2>
+        <h2>Login</h2>
         <form method="post">
             {% csrf_token %}
             {{ form }}
-            <input type="submit" value="ورود">
+            <input type="submit" value="Enter">
         </form>
         <div class="message">
-            <p>اگر حساب کاربری ندارید، <a href="{% url 'player:register' %}">ثبت نام کنید</a></p>
+            <p>if you don't have an account,<a href="{% url 'player:register' %}">Sign up</a></p>
         </div>
     </div>
 </body>

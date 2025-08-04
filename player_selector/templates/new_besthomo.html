@@ -53,7 +53,7 @@
 </head>
 <body>
     <div class="container">
-        <form method="post" action="{% url 'logout' %}" style="text-align: right; margin-bottom: 10px;">
+        <form method="post" action="{% url 'player:logout' %}" style="text-align: right; margin-bottom: 10px;">
             {% csrf_token %}
             <button type="submit" style="
                 background-color: #dc3545;
